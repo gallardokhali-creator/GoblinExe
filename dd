@@ -1436,6 +1436,7 @@ ThemeManager:SetFolder('goblin')
 SaveManager:SetFolder('goblin/configs')
 SaveManager:BuildConfigSection(Tabs['UI Settings']) 
 ThemeManager:ApplyToTab(Tabs['UI Settings'])
+ThemeManager:ApplyTheme('Cyberpunk')
 
 Library:Notify("ESP Initialized")
 
